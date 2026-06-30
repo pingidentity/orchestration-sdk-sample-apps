@@ -14,6 +14,6 @@
     "@forgerock/oidc-client": "latest"
   },
   "devDependencies": {
-    "vite": "^5.4.9"
+    "vite": "^6.4.3"
   }
 }
